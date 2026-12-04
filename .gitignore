@@ -1,0 +1,18 @@
+# Python bytecode and cache
+__pycache__/
+pycache/
+*.py[cod]
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups (stored outside repo, ignore if accidentally placed inside)
+DeveloperPortfolio_Backups/
+*.tar.gz
