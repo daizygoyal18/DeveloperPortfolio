@@ -1,0 +1,23 @@
+========================================
+     SYSTEM INFORMATION REPORT
+========================================
+Name: Daizy Goyal
+Roll Number: 2601010168
+Date: Fri Dec  4 15:02:59 IST 2026
+
+CPU INFORMATION
+CPU Model: Apple M4
+CPU Cores: 10
+
+MEMORY INFORMATION
+Total Memory: 16.00 GB
+Estimated Used Memory: 8.66 GB
+
+TOP 3 PROCESSES BY CPU USAGE
+  4.0 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+  2.3 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  1.7 /usr/libexec/dasd
+
+========================================
+Report generated successfully.
+========================================
