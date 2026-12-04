@@ -47,11 +47,11 @@
 
 ## Semester 3 Onwards (Future Specialisation)
 
-- **Specialisation Track:** `[Chosen Specialisation Track — to be confirmed later: Full-Stack Development / Data Science / Cybersecurity / DevOps]`
+- **Specialisation Track:** **Track C — Cybersecurity** (Ethical Hacking, Networking & Linux)
 
 ### Semester 3–4 (Planned Foundation)
-- Select one specialisation track from the options above after completing Semester 2 core subjects.
-- Plan to build structured mini-projects applying Data Structures, SQL databases, and version control best practices.
+- Strengthen Computer Networks, Operating Systems, Data Structures, and SQL database fundamentals.
+- Plan to build **Linux Log & Suspicious Activity Monitor (Python + Bash)** and practice version control best practices.
 
 ### Semester 5–6 (Planned Projects & Practical Exposure)
 - Plan to build 2–3 well-documented team or individual projects aligned with the chosen track.
