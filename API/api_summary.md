@@ -42,8 +42,8 @@ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.f
 
 ```json
 {
-  "name": null,
-  "repos": 6,
+  "name": "Daizy Goyal",
+  "repos": 7,
   "followers": 1,
   "joined": "2026-09-21T06:34:56Z"
 }
