@@ -4,7 +4,7 @@
 
 - **Student:** Daizy Goyal
 - **Roll Number:** `2601010168`
-- **University & Batch:** `[University Name]` | `[Batch / Year]`
+- **University & Batch:** `K.R. Mangalam University` | `2026-2030`
 - **Environment:** macOS 15.5 (Apple M4, 16 GB RAM, 251 GB SSD)
 - **GitHub Profile:** [https://github.com/daizygoyal18](https://github.com/daizygoyal18)
 - **LinkedIn Profile:** `[LinkedIn Profile URL — update before submission]`
