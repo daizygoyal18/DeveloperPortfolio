@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daizy Goyal | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #243247;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #1e293b 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(30, 41, 59, 0.92));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2.25rem 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 18px 40px rgba(2, 6, 23, 0.4);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #082f49;
+      border-color: transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: #ffffff;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.86rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.96rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="eyebrow">BTech CSE Portfolio</span>
+      <h1>Daizy Goyal</h1>
+      <p class="meta">
+        <strong>University:</strong> [University Name] &nbsp;|&nbsp;
+        <strong>Batch:</strong> [Batch / Year] &nbsp;|&nbsp;
+        <strong>Roll No:</strong> 2601010168
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/daizygoyal18/DeveloperPortfolio" target="_blank" rel="noopener">View Capstone Repo</a>
+        <a class="btn" href="Portfolio/resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <a class="btn" href="Portfolio/learning_roadmap.md" target="_blank" rel="noopener">Learning Roadmap</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am Daizy Goyal, a first-semester B.Tech Computer Science &amp; Engineering student building strong foundations in
+        command-line systems, shell scripting, version control, REST APIs, and web development. Working on a MacBook Air
+        (Apple M4), I enjoy turning lab concepts into clean, automated scripts and well-documented repositories.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span class="badge">macOS &amp; Linux CLI</span>
+        <span class="badge">Bash Shell Scripting</span>
+        <span class="badge">Git &amp; GitHub</span>
+        <span class="badge">GitHub Pages</span>
+        <span class="badge">Python</span>
+        <span class="badge">REST APIs (curl &amp; jq)</span>
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Markdown Documentation</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <div>
+            <h3>DeveloperPortfolio (Capstone)</h3>
+            <p>
+              Beginner Developer Ecosystem Portfolio featuring Apple M4 system profiling, binary conversions,
+              executable Bash automation scripts (<code>sysinfo.sh</code> &amp; <code>backup.sh</code>), REST API JSON analysis,
+              resume PDF, career roadmap, and this GitHub Pages site.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>Shell · APIs · HTML/CSS</span>
+            <a href="https://github.com/daizygoyal18/DeveloperPortfolio" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>cse103-lab-LAB3</h3>
+            <p>
+              Lab project focused on GitHub collaboration workflows, Python scripting, and REST API interaction.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>Python</span>
+            <a href="https://github.com/daizygoyal18/cse103-lab-LAB3" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>JavaScript Quiz Game</h3>
+            <p>
+              Beginner-friendly interactive quiz application built with HTML, CSS, and JavaScript.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>JavaScript</span>
+            <a href="https://github.com/daizygoyal18/JavaScript-quiz-game" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><strong>GitHub:</strong> <a href="https://github.com/daizygoyal18" target="_blank" rel="noopener">https://github.com/daizygoyal18</a></li>
+        <li><strong>LinkedIn:</strong> [LinkedIn Profile URL — update before submission]</li>
+        <li><strong>Email:</strong> [Email Address — update before submission]</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Built by Daizy Goyal (Roll No: 2601010168) &middot; Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
